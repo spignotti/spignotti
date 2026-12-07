@@ -4,7 +4,6 @@ I build data pipelines, geospatial models and production applications, from raw 
 
 ## Selected projects
 
-- **[berlin-lst-downscaling](https://github.com/spignotti/berlin-lst-downscaling)**: deep-learning downscaling of satellite land surface temperature for Berlin (master's thesis)
 - **[urban-tree-transfer](https://github.com/spignotti/urban-tree-transfer)**: cross-city transfer of urban tree classification with Sentinel-2
 - **[kitamap](https://github.com/spignotti/kitamap)**: GIS analysis of daycare supply in Berlin
 
